@@ -35,32 +35,27 @@ public class Invoice
 
         if (_item1 != null)
         {
-            double subtotal1 = CalculatePrice(_item1);
-            total += subtotal1;
+            total += CalculatePrice(_item1);
         }
 
         if (_item2 != null)
         {
-            double subtotal2 = CalculatePrice(_item2);
-            total += subtotal2;
+            total += CalculatePrice(_item2);
         }
 
         if (_item3 != null)
         {
-            double subtotal3 = CalculatePrice(_item3);
-            total += subtotal3;
+            total += CalculatePrice(_item3);
         }
 
         if (_item4 != null)
         {
-            double subtotal4 = CalculatePrice(_item4);
-            total += subtotal4;
+            total += CalculatePrice(_item4);
         }
 
         if (_item5 != null)
         {
-            double subtotal5 = CalculatePrice(_item5);
-            total += subtotal5;
+            total += CalculatePrice(_item5);
         }
 
         return total;
