@@ -35,7 +35,7 @@ public class Invoice
 
         if (_item1 != null)
         {
-            double subtotal1 = _item1.Price * _item1.Quantity;
+            double subtotal1 = CalculatePrice();
             total += subtotal1;
         }
 
@@ -64,5 +64,10 @@ public class Invoice
         }
 
         return total;
+    }
+
+    private double CalculatePrice()
+    {
+        return _item1.Price * _item1.Quantity;
     }
 }
