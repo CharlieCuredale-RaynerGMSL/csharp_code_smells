@@ -41,25 +41,25 @@ public class Invoice
 
         if (_item2 != null)
         {
-            double subtotal2 = _item2.Price * _item2.Quantity;
+            double subtotal2 = CalculatePrice(_item2);
             total += subtotal2;
         }
 
         if (_item3 != null)
         {
-            double subtotal3 = _item3.Price * _item3.Quantity;
+            double subtotal3 = CalculatePrice(_item3);
             total += subtotal3;
         }
 
         if (_item4 != null)
         {
-            double subtotal4 = _item4.Price * _item4.Quantity;
+            double subtotal4 = CalculatePrice(_item4);
             total += subtotal4;
         }
 
         if (_item5 != null)
         {
-            double subtotal5 = _item5.Price * _item5.Quantity;
+            double subtotal5 = CalculatePrice(_item5);
             total += subtotal5;
         }
 
