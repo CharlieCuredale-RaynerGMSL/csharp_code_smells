@@ -24,7 +24,7 @@ public class InsertionSort
         Swapper = swapper;
     }
 
-    public Swapper Swapper { get; private set; }
+    private Swapper Swapper { get; }
 
     public int[] Sort(int[] input)
     {
