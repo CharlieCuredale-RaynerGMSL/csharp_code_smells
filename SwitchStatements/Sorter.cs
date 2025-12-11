@@ -19,15 +19,22 @@ public class Sorter
                 input = Quick(input);
                 break;
             case SortKind.Insertion:
-                for (int i = 0; i < input.Length - 1; i++) {
-                    for(int j = i+1;j > 0;j--){
-                        if(input[j] < input[j-1]){
-                            Swap(input, j, j-1);
-                        }
-                    }
-                }
+                input = Insertion(input);
                 break;
         }
+        return input;
+    }
+
+    private int[] Insertion(int[] input)
+    {
+        for (int i = 0; i < input.Length - 1; i++) {
+            for(int j = i+1;j > 0;j--){
+                if(input[j] < input[j-1]){
+                    Swap(input, j, j-1);
+                }
+            }
+        }
+
         return input;
     }
 
