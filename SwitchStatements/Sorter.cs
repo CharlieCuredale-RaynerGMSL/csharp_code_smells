@@ -13,7 +13,7 @@ public class Sorter
     {
         switch(kind){
             case SortKind.Bubble:
-                Bubble(input);
+                input = Bubble(input);
                 break;
             case SortKind.Quick:
                 input = Quicksort(input, 0, input.Length - 1);
@@ -31,7 +31,7 @@ public class Sorter
         return input;
     }
 
-    private void Bubble(int[] input)
+    private int[] Bubble(int[] input)
     {
         bool sorted = false;
         while(!sorted){
@@ -43,6 +43,8 @@ public class Sorter
                 }
             }
         }
+
+        return input;
     }
 
     private void Swap(int[] input, int index1, int index2) {
