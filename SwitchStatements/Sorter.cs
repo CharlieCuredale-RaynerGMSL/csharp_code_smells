@@ -16,7 +16,7 @@ public class Sorter
                 input = Bubble(input);
                 break;
             case SortKind.Quick:
-                input = Quicksort(input, 0, input.Length - 1);
+                input = Quick(input);
                 break;
             case SortKind.Insertion:
                 for (int i = 0; i < input.Length - 1; i++) {
@@ -28,6 +28,12 @@ public class Sorter
                 }
                 break;
         }
+        return input;
+    }
+
+    private int[] Quick(int[] input)
+    {
+        input = Quicksort(input, 0, input.Length - 1);
         return input;
     }
 
